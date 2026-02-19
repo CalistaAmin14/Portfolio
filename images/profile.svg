@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+  <rect width="100%" height="100%" fill="#0b1220"/>
+  <g fill="#6ee7b7" font-family="sans-serif" font-size="36" text-anchor="middle">
+    <circle cx="360" cy="260" r="140" fill="#072033" stroke="#6ee7b7" stroke-width="6"/>
+    <text x="360" y="400">Profile</text>
+  </g>
+</svg>
